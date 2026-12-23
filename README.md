@@ -6,5 +6,5 @@ Work-stealing thread pool на Rust (только std).
 
 ```bash
 make check           # cargo fmt --check, clippy -D warnings, тесты
-cargo run --release  # демо: 1e6 задач + параллельный merge sort
+cargo run --release  # демо: 1_000_000 задач + параллельный merge sort
 ```
